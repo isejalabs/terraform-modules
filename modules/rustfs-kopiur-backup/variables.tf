@@ -31,3 +31,9 @@ variable "onepassword_vault_id" {
   description = "UUID of the 1Password vault the \"<name>#<env>\" item (see var.name) is created in."
   type        = string
 }
+
+variable "quota" {
+  description = "Bucket storage quota, in bytes. Passed through to rustfs-bucket-user."
+  type        = number
+  default     = 10 * 1024 * 1024 * 1024 # 10 GiB
+}

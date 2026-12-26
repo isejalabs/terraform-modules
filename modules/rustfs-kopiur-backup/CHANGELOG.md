@@ -33,6 +33,8 @@ This module tries to adhere to [Semantic Versioning](https://semver.org/spec/v2.
 
 ### Added
 
+- `var.quota` sets the bucket quota in bytes, passed to `rustfs-bucket-user`. The default stays 10 GiB.
+
 ### Changed
 
 ### Removed
