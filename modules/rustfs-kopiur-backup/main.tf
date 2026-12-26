@@ -8,7 +8,8 @@ locals {
 module "bucket_user" {
   source = "../rustfs-bucket-user"
 
-  name = local.full_name
+  name  = local.full_name
+  quota = var.quota
 }
 
 resource "random_password" "kopia_password" {
